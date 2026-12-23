@@ -1,0 +1,17 @@
+.provider-legal .policy-card {
+  overflow-wrap: anywhere;
+}
+
+.provider-legal .policy-card ol {
+  padding-left: 1.5rem;
+}
+
+.provider-legal .policy-card ol li {
+  display: list-item;
+  list-style: decimal;
+  padding-left: 0;
+}
+
+.provider-legal .policy-card ol li::before {
+  content: none;
+}

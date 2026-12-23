@@ -1,0 +1,498 @@
+{
+  "metadata": [
+    "Effective Date: 23 December 2026",
+    "Website: https://grednow.online",
+    "Contact: storegred@gmail.com",
+    "Phone: +91 8891541244"
+  ],
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Welcome to GRED."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED is a technology-enabled home-services marketplace that connects customers with independent service providers through its website and mobile applications."
+        },
+        {
+          "kind": "paragraph",
+          "text": "These Terms & Conditions govern your access to and use of GRED's website, Customer Application, Service Provider Application and associated services."
+        },
+        {
+          "kind": "paragraph",
+          "text": "By registering, accessing or using GRED, you agree to these Terms & Conditions. If you do not agree, please discontinue using the platform."
+        }
+      ]
+    },
+    {
+      "heading": "2. Nature of GRED's Services",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED operates as an intermediary platform connecting customers with independent service providers."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED enables customers to:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Discover available home and local services.",
+            "View service descriptions and applicable prices.",
+            "Place instant or scheduled service requests.",
+            "Receive booking updates and service-provider information.",
+            "Track the status of eligible bookings.",
+            "Rate and review completed services.",
+            "Contact GRED for assistance and complaint resolution."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED facilitates the connection and booking process. The actual service is performed by the respective independent service provider."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Unless expressly stated otherwise, service providers are not employees, agents or representatives of GRED."
+        }
+      ]
+    },
+    {
+      "heading": "3. User Registration and Account Responsibility",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Users must provide accurate and up-to-date information when creating an account."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Users are responsible for:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Maintaining the confidentiality of their account and OTP.",
+            "Providing a valid mobile number and other requested information.",
+            "Ensuring their booking details and service address are accurate.",
+            "Not sharing their account access with unauthorized individuals.",
+            "Immediately reporting suspected unauthorized account activity."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED may restrict, suspend or terminate accounts involved in fraudulent, abusive or unlawful activities."
+        }
+      ]
+    },
+    {
+      "heading": "4. Booking and Order Confirmation",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Customers may request services through the instant or scheduled booking options available on GRED."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "An instant booking is subject to provider availability and successful assignment.",
+            "A scheduled booking is subject to availability for the selected date and time.",
+            "Submitting a booking request does not necessarily guarantee acceptance by a service provider.",
+            "A booking shall be treated as confirmed when the platform displays the applicable confirmation or assignment status.",
+            "Customers must provide accurate service descriptions and location details.",
+            "Any additional work requested beyond the original booking may require a revised price or separate approval."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED may cancel or decline a booking where a provider is unavailable, the service cannot reasonably be performed, or operational or safety circumstances require it."
+        }
+      ]
+    },
+    {
+      "heading": "5. Pricing and Payments",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Service prices, applicable charges and other payment information will be displayed or communicated through the platform, as applicable."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Customers must pay the amount applicable to the confirmed service.",
+            "Any applicable platform fee, convenience charge, taxes or other charges will be disclosed before payment.",
+            "Service providers must not demand unauthorized additional payments.",
+            "Customers must not make payments outside the designated payment process where GRED requires platform-based payment.",
+            "Payment confirmation is subject to verification by the relevant payment service provider or payment system.",
+            "GRED may facilitate payment collection and settlement where supported by the applicable payment arrangement."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED is not responsible for payment failures caused by banks, payment gateways, network interruptions or other third-party payment systems, but will reasonably assist with payment-related complaints."
+        }
+      ]
+    },
+    {
+      "heading": "6. Cancellation and Refund Policy",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Customers may request cancellation through the available application features or by contacting GRED."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cancellation and refund eligibility may depend on:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Whether the booking has been accepted.",
+            "Whether a service provider has been assigned or dispatched.",
+            "Whether the provider has arrived at the customer's location.",
+            "Whether the service has commenced or been completed.",
+            "The reason for cancellation.",
+            "Any applicable cancellation terms disclosed before booking."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Refunds, where approved, will generally be processed through the original payment method or another permitted payment channel."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Actual crediting time may depend on the bank or payment service provider."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nothing in this section limits a customer's statutory rights regarding deficient, defective, misrepresented or undelivered services."
+        }
+      ]
+    },
+    {
+      "heading": "7. Customer Responsibilities",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Customers agree to:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Provide a safe and reasonable working environment.",
+            "Provide correct service requirements and access information.",
+            "Treat service providers respectfully.",
+            "Ensure that someone is available at the agreed location when required.",
+            "Avoid harassment, threats, discrimination, violence or inappropriate behaviour.",
+            "Avoid requesting illegal, unsafe or unauthorized services.",
+            "Pay the agreed charges for services received."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Customers must report misconduct, property damage, safety concerns or unauthorized payment requests to GRED."
+        }
+      ]
+    },
+    {
+      "heading": "8. Independent Service Providers",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Service providers listed on GRED operate independently and are responsible for the services they undertake."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED may conduct verification or onboarding checks as part of its operational processes. However, such checks should not be interpreted as an unconditional guarantee of a provider's identity, qualifications, conduct or service quality."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Service providers are responsible for:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Performing services professionally.",
+            "Maintaining appropriate service standards.",
+            "Arriving within the agreed time, subject to reasonable circumstances.",
+            "Protecting customer privacy and property.",
+            "Ensuring their personnel behave appropriately.",
+            "Complying with applicable laws and safety requirements."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "9. Service Quality, Ratings and Complaints",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED aims to maintain a reliable service experience."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Customers may submit ratings, reviews and complaints based on their actual service experience."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED may investigate complaints and take appropriate action, including:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Issuing warnings.",
+            "Requesting explanations from service providers.",
+            "Restricting access to particular services.",
+            "Temporarily suspending accounts.",
+            "Permanently removing service providers or users in serious cases."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Reviews must be genuine, relevant and free from abusive, fraudulent or misleading content."
+        }
+      ]
+    },
+    {
+      "heading": "10. Instant and Scheduled Bookings",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may provide instant and scheduled booking facilities depending on service availability."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Estimated arrival times are indicative and may change due to traffic, weather, provider availability, location accuracy or unforeseen circumstances."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED will make reasonable efforts to communicate relevant booking updates."
+        },
+        {
+          "kind": "paragraph",
+          "text": "An estimated arrival time does not constitute an unconditional guarantee of arrival at an exact time."
+        }
+      ]
+    },
+    {
+      "heading": "11. Promotional Offers and Featured Listings",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may provide promotional discounts, referral benefits, featured listings or other promotional facilities."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Promotional offers:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "May be subject to separate eligibility conditions.",
+            "May have validity periods and usage restrictions.",
+            "Cannot be exchanged for cash unless expressly stated.",
+            "May be withdrawn or modified in accordance with applicable law and disclosed conditions."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Paid or sponsored placement, where offered, may influence listing visibility. Such placement does not necessarily indicate superior service quality or an endorsement by GRED."
+        }
+      ]
+    },
+    {
+      "heading": "12. Prohibited Activities",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Users must not:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Create fraudulent or duplicate accounts.",
+            "Manipulate ratings, reviews or booking activity.",
+            "Misuse customer or service-provider information.",
+            "Harass, threaten or abuse other users.",
+            "Attempt unauthorized access to GRED systems.",
+            "Reverse engineer, disrupt or exploit the platform.",
+            "Use GRED for illegal activities.",
+            "Misrepresent their identity or authority.",
+            "Circumvent applicable payment or platform processes."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED reserves the right to investigate suspected violations and take appropriate action."
+        }
+      ]
+    },
+    {
+      "heading": "13. Privacy and Personal Information",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED collects and processes personal information necessary to operate its services, manage bookings, communicate with users, facilitate payments and improve platform operations."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Personal information is handled in accordance with the GRED Privacy Policy."
+        },
+        {
+          "kind": "paragraph",
+          "text": "By using GRED, you acknowledge that your information may be processed and shared as described in that policy."
+        }
+      ]
+    },
+    {
+      "heading": "14. Intellectual Property",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED's name, logo, application design, website content, software, graphics and other proprietary materials are protected by applicable intellectual property laws."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Users may not reproduce, distribute, modify or commercially exploit GRED's intellectual property without prior written permission."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Service-provider logos and business information may be displayed for service identification and promotion under the applicable provider agreement."
+        }
+      ]
+    },
+    {
+      "heading": "15. Suspension and Termination",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may restrict, suspend or terminate access where:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "These Terms & Conditions are violated.",
+            "Fraudulent or unlawful activities are identified.",
+            "User safety is at risk.",
+            "Repeated complaints or serious misconduct are reported.",
+            "The platform is misused or compromised.",
+            "Continued access is prohibited by law."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Where reasonably appropriate, GRED may provide notice or an opportunity to respond. Immediate action may be taken where safety, fraud or legal concerns require it."
+        }
+      ]
+    },
+    {
+      "heading": "16. Limitation of Liability",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED makes reasonable efforts to maintain platform availability and facilitate reliable connections between customers and service providers."
+        },
+        {
+          "kind": "paragraph",
+          "text": "To the extent permitted by applicable law, GRED shall not be responsible for:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Independent acts or omissions of service providers.",
+            "Delays arising from circumstances beyond reasonable control.",
+            "Temporary service interruptions or technical failures.",
+            "Third-party payment system failures.",
+            "Losses resulting from inaccurate information supplied by users."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nothing in these Terms excludes liability that cannot legally be excluded, including applicable consumer rights, statutory remedies or liability for fraud or wilful misconduct."
+        }
+      ]
+    },
+    {
+      "heading": "17. Changes to Services and Terms",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may modify, update or discontinue platform features when reasonably necessary for operational, technical, security or legal reasons."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Updated Terms & Conditions will be published on the website or application. Continued use after an updated version becomes effective will be subject to the revised terms, where permitted by law."
+        }
+      ]
+    },
+    {
+      "heading": "18. Governing Law and Jurisdiction",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "These Terms & Conditions are governed by the laws of India."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Subject to applicable consumer protection laws and the jurisdiction of competent authorities, disputes shall be subject to the jurisdiction of competent courts in Kerala."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nothing in this clause restricts a customer's right to approach an appropriate consumer commission or other competent authority."
+        }
+      ]
+    },
+    {
+      "heading": "19. Grievance Redressal",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "For questions, complaints, booking disputes, payment concerns or service-related issues, contact:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED Customer Support"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Email: storegred@gmail.com"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Phone: +91 8891541244"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Website: https://grednow.online"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Grievance Officer: [Insert appointed officer's full name and designation]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Grievance Email: [Insert designated grievance email]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED will acknowledge consumer grievances within 48 hours and endeavour to resolve them within the applicable statutory period, including the prescribed one-month period where applicable."
+        }
+      ]
+    },
+    {
+      "heading": "20. Acceptance",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "By accessing or using GRED, you acknowledge that you have read, understood and agreed to these Terms & Conditions."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED – Connecting You to Reliable Services."
+        }
+      ]
+    }
+  ]
+}

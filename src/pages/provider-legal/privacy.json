@@ -1,0 +1,612 @@
+{
+  "metadata": [
+    "Effective Date: 23 December 2026",
+    "Website: https://grednow.online",
+    "Email: storegred@gmail.com",
+    "Phone: +91 8891541244"
+  ],
+  "sections": [
+    {
+      "heading": "1. Introduction",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED (\"we\", \"our\", \"us\") respects the privacy of its customers, service providers and website visitors."
+        },
+        {
+          "kind": "paragraph",
+          "text": "This Privacy Policy explains how GRED collects, uses, processes, stores, shares and protects personal information when you access or use:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "GRED Customer Application.",
+            "GRED Service Provider Application.",
+            "GRED website.",
+            "GRED administrative and operational services."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "This policy applies to all individuals who interact with GRED."
+        },
+        {
+          "kind": "paragraph",
+          "text": "By using our platform, you acknowledge the practices described in this Privacy Policy."
+        }
+      ]
+    },
+    {
+      "heading": "2. Information We Collect",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Depending on how you use GRED, we may collect the following categories of information."
+        },
+        {
+          "kind": "subheading",
+          "text": "A. Personal and Account Information"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Name.",
+            "Mobile number.",
+            "Email address, where provided.",
+            "Account identification details.",
+            "Profile information.",
+            "Account registration and authentication details."
+          ]
+        },
+        {
+          "kind": "subheading",
+          "text": "B. Location Information"
+        },
+        {
+          "kind": "paragraph",
+          "text": "To facilitate home-service bookings, GRED may collect location information, including:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Current or approximate device location, where permission is granted.",
+            "Customer-provided service addresses.",
+            "Booking locations.",
+            "Location information necessary to help service providers reach customers."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Location information is used for booking fulfilment, service availability and operational purposes."
+        },
+        {
+          "kind": "paragraph",
+          "text": "You can manage device location permissions through your device settings. Certain location-dependent features may not function correctly without the required permission."
+        },
+        {
+          "kind": "subheading",
+          "text": "C. Booking and Transaction Information"
+        },
+        {
+          "kind": "paragraph",
+          "text": "We may collect:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Service categories and selected services.",
+            "Booking details and service requirements.",
+            "Booking date and time.",
+            "Booking status and assignment information.",
+            "Service-provider details associated with bookings.",
+            "Payment status and transaction references.",
+            "Cancellation and refund information.",
+            "Customer ratings, reviews and complaints."
+          ]
+        },
+        {
+          "kind": "subheading",
+          "text": "D. Service Provider Information"
+        },
+        {
+          "kind": "paragraph",
+          "text": "For individuals or businesses registering as service providers, we may collect:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Business or service-provider name.",
+            "Owner or manager information.",
+            "Contact number and business address.",
+            "Service categories and descriptions.",
+            "Service availability.",
+            "Profile photographs, business logos or other submitted documents.",
+            "Service ratings and customer feedback.",
+            "Booking and performance-related information."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Additional verification information may be requested where necessary for provider onboarding or platform safety."
+        },
+        {
+          "kind": "subheading",
+          "text": "E. Device and Technical Information"
+        },
+        {
+          "kind": "paragraph",
+          "text": "We may collect technical information such as:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Device type and operating system.",
+            "Application version.",
+            "Device and application identifiers.",
+            "IP address and diagnostic information.",
+            "Crash reports and technical logs.",
+            "Network and application performance information.",
+            "Push notification registration tokens."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "This information helps us maintain application security, troubleshoot problems and improve performance."
+        }
+      ]
+    },
+    {
+      "heading": "3. How We Use Your Information",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED uses collected information for legitimate platform and operational purposes, including:"
+        },
+        {
+          "kind": "ordered",
+          "items": [
+            "Creating and managing user accounts.",
+            "Authenticating users through OTP and other supported authentication methods.",
+            "Processing instant and scheduled bookings.",
+            "Matching customers with available service providers.",
+            "Communicating booking confirmations and updates.",
+            "Facilitating service-provider assignment and arrival coordination.",
+            "Processing or verifying payment transactions where applicable.",
+            "Handling cancellations, refunds and complaints.",
+            "Maintaining ratings, reviews and service history.",
+            "Preventing fraudulent accounts and unauthorized activities.",
+            "Improving application functionality and reliability.",
+            "Sending important service-related notifications.",
+            "Providing customer support.",
+            "Meeting applicable legal and regulatory obligations."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "We do not intend to use personal information for purposes unrelated to the operation of GRED without an appropriate lawful basis."
+        }
+      ]
+    },
+    {
+      "heading": "4. Information Sharing",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may share relevant information with the following parties when necessary."
+        },
+        {
+          "kind": "subheading",
+          "text": "A. Between Customers and Service Providers"
+        },
+        {
+          "kind": "paragraph",
+          "text": "To fulfil a booking, relevant information may be shared between the customer and the assigned service provider."
+        },
+        {
+          "kind": "paragraph",
+          "text": "This may include:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Customer name.",
+            "Service address and relevant location details.",
+            "Contact information where necessary.",
+            "Service requirements.",
+            "Booking date and time."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Service providers may receive the information necessary to accept and complete the assigned service."
+        },
+        {
+          "kind": "subheading",
+          "text": "B. Technology and Infrastructure Providers"
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED uses third-party technology services to operate its platform."
+        },
+        {
+          "kind": "paragraph",
+          "text": "These may include:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Firebase for supported authentication, storage and notification-related functionality.",
+            "Supabase for database and backend functionality.",
+            "Google or other supported infrastructure services.",
+            "Payment gateways and financial service providers, where integrated.",
+            "Hosting, monitoring and technical support providers."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "These service providers may process relevant information to provide their services to GRED, subject to applicable arrangements and laws."
+        },
+        {
+          "kind": "subheading",
+          "text": "C. Legal and Regulatory Authorities"
+        },
+        {
+          "kind": "paragraph",
+          "text": "We may disclose information when required by law, court order, regulatory authority or lawful government request."
+        },
+        {
+          "kind": "subheading",
+          "text": "D. Safety and Fraud Prevention"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Information may be shared when reasonably necessary to investigate fraud, protect users, prevent unlawful activities or address serious safety concerns."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED does not sell users' personal information to third parties for their independent commercial use."
+        }
+      ]
+    },
+    {
+      "heading": "5. Payment Information",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may facilitate payments through supported payment service providers."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Payment processing may involve third-party payment gateways, banks or other authorized financial service providers."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Depending on the payment method:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "GRED may receive payment status and transaction references.",
+            "Payment providers may process payment-related information.",
+            "Refunds may require coordination with the relevant payment provider."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED does not intend to store complete card numbers, CVV codes, UPI PINs or banking passwords in its application databases."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Users should never share OTPs, UPI PINs or banking credentials with anyone claiming to represent GRED."
+        }
+      ]
+    },
+    {
+      "heading": "6. Location and Device Permissions",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Certain GRED features may require access to device permissions."
+        },
+        {
+          "kind": "paragraph",
+          "text": "These may include:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Location access for service-address selection and booking coordination.",
+            "Camera or photo-library access for profile pictures or supporting images.",
+            "Notification permission for booking updates and service alerts."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Permissions are requested when required by the relevant feature."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Users can withdraw optional device permissions through their device settings. Withdrawing permission may limit certain application functionalities."
+        }
+      ]
+    },
+    {
+      "heading": "7. Notifications and Communication",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may communicate with users through:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "SMS messages.",
+            "OTP authentication messages.",
+            "Push notifications.",
+            "Phone calls.",
+            "Email communications.",
+            "In-app notifications."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "These communications may relate to account verification, booking status, provider assignment, service updates, payment information, security alerts and customer support."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Promotional communications, where applicable, will be handled subject to the relevant consent and opt-out requirements."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Users may disable optional push notifications through their device settings."
+        }
+      ]
+    },
+    {
+      "heading": "8. Data Storage and Security",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED uses third-party infrastructure and reasonable technical and organizational measures to protect personal information against unauthorized access, misuse, alteration, disclosure or destruction."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Security measures may include access restrictions, authentication controls, system monitoring and other safeguards appropriate to the information being processed."
+        },
+        {
+          "kind": "paragraph",
+          "text": "However, no electronic transmission or storage system can be guaranteed to be completely secure."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED will take reasonable steps to investigate and address security incidents in accordance with applicable legal requirements."
+        }
+      ]
+    },
+    {
+      "heading": "9. Data Retention",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED retains personal information only for as long as reasonably necessary for the purposes for which it was collected, including:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Maintaining active accounts.",
+            "Managing bookings and service history.",
+            "Resolving disputes and complaints.",
+            "Maintaining transaction records.",
+            "Preventing fraud and misuse.",
+            "Complying with legal and regulatory requirements."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "When information is no longer required, GRED will take appropriate steps to delete or anonymize it, subject to applicable legal retention requirements."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Deleting an account may not immediately remove information that must be retained for legal, financial, security or dispute-resolution purposes."
+        }
+      ]
+    },
+    {
+      "heading": "10. User Rights and Account Deletion",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Subject to applicable law, users may request:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Access to information associated with their account.",
+            "Correction of inaccurate personal information.",
+            "Deletion of personal information where legally permissible.",
+            "Withdrawal of consent for processing based on consent.",
+            "Information about how their personal data is used.",
+            "Assistance with privacy-related complaints."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Users may request account deletion by using available account settings or contacting GRED."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Account and privacy requests:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Email: storegred@gmail.com"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Please provide sufficient information to verify your account before a request is processed."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Certain records may be retained where required by applicable law or necessary to establish, exercise or defend legal claims."
+        }
+      ]
+    },
+    {
+      "heading": "11. Children's Privacy",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED's services are intended for individuals who are at least 18 years old."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We do not knowingly seek to collect personal information from children in violation of applicable law."
+        },
+        {
+          "kind": "paragraph",
+          "text": "If we become aware that personal information has been collected from a child without the legally required authorization, we will take appropriate steps to address the situation."
+        }
+      ]
+    },
+    {
+      "heading": "12. Third-Party Services and Links",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may use or integrate third-party services, including payment providers, authentication systems, infrastructure providers and external websites."
+        },
+        {
+          "kind": "paragraph",
+          "text": "These services may have their own privacy policies and terms."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED is not responsible for the independent privacy practices of third-party websites or services. Users should review the relevant third-party policies when interacting with those services."
+        }
+      ]
+    },
+    {
+      "heading": "13. Cookies and Website Technologies",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Our website may use cookies, session identifiers or similar technologies to:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Maintain website functionality.",
+            "Improve user experience.",
+            "Remember relevant preferences.",
+            "Analyze website performance.",
+            "Support security and troubleshooting."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Users may manage cookies through their browser settings. Disabling certain cookies may affect website functionality."
+        }
+      ]
+    },
+    {
+      "heading": "14. Changes to This Privacy Policy",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "GRED may update this Privacy Policy to reflect changes in its services, technology, operational practices or applicable laws."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Updated versions will be published on our website or within the application."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The revised policy will indicate its effective date. Where legally required, GRED will provide additional notice or obtain consent for material changes in processing."
+        }
+      ]
+    },
+    {
+      "heading": "15. Grievance Redressal and Privacy Contact",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "For privacy-related questions, data requests, complaints or concerns, contact:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED – Privacy and Grievance Support"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Email: storegred@gmail.com"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Phone: +91 8891541244"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Website: https://grednow.online"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Grievance Officer: [Insert full name and designation]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Designated Email: [Insert grievance email]"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Business Address: Rajagiri Valley Road, Kakkanad, Kerala – 682039."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED will acknowledge applicable consumer grievances within 48 hours and endeavour to resolve them within the applicable statutory period."
+        }
+      ]
+    },
+    {
+      "heading": "16. Applicable Law",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "This Privacy Policy is governed by the laws of India, including applicable data protection and consumer protection legislation."
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED intends to comply with applicable requirements under the Digital Personal Data Protection Act, 2023, and the Digital Personal Data Protection Rules, 2025, as and when their respective provisions become applicable."
+        }
+      ]
+    },
+    {
+      "heading": "17. Contact Us",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "For any questions about this Privacy Policy or the handling of your personal information:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "GRED"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Website: https://grednow.online"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Email: storegred@gmail.com"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Phone: +91 8891541244"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Your trust matters to us. GRED is committed to providing a reliable and responsible digital service experience."
+        }
+      ]
+    }
+  ]
+}

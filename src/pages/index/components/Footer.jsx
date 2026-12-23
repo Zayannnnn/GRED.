@@ -1,3 +1,4 @@
+import FooterLegalLinks from '../../../components/FooterLegalLinks.jsx';
 import React from 'react';
 import { handleNavLinkClick } from '../../../utils/scroll.js';
 
@@ -73,11 +74,7 @@ function Footer() {
       {/* Footer Bottom */}
       <div className="footer-bottom">
         <p id="copyright-text">&copy; 2026 GRED. All rights reserved. Vetted partners on active warranty schedules.</p>
-        <div className="footer-bottom-links">
-          <a href="/terms-of-service" id="footer-link-tos">Terms of Service</a>
-          <a href="/privacy-policy" id="footer-link-privacy">Privacy Policy</a>
-          <a href="/delete-data" id="footer-link-delete-data">Delete Account Data</a>
-        </div>
+        <FooterLegalLinks />
       </div>
     </footer>
   );

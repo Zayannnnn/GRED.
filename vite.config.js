@@ -16,6 +16,8 @@ export default defineConfig({
         deleteData: resolve(__dirname, 'delete-data/index.html'),
         privacyPolicy: resolve(__dirname, 'privacy-policy/index.html'),
         termsOfService: resolve(__dirname, 'terms-of-service/index.html'),
+        providerTerms: resolve(__dirname, 'provider-terms-of-service/index.html'),
+        providerPrivacy: resolve(__dirname, 'provider-privacy-policy/index.html'),
         thankyou: resolve(__dirname, 'thankyou/index.html'),
         investSuccess: resolve(__dirname, 'invest-success/index.html'),
         providerThankyou: resolve(__dirname, 'provider-thankyou/index.html'),
