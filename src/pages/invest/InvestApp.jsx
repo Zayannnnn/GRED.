@@ -194,32 +194,6 @@ function InvestApp() {
         <h3 className="invest-stat-title">Low Asset Overhead</h3>
         <p className="invest-stat-desc">Highly optimized capital structure driving outstanding capital efficiency and powerful cash margins at maturity.</p>
       </div>
-
-      {/* Card 6 */}
-      <div className="invest-stat-card">
-        <div className="invest-stat-illustration" aria-hidden="true">
-          <svg viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="infinityLoop" x1="0%" x2="100%" y1="0%" y2="100%">
-                <stop offset="0%" stopColor="#FFB200" />
-                <stop offset="50%" stopColor="#ea580c" />
-                <stop offset="100%" stopColor="#FFC933" />
-              </linearGradient>
-              <filter id="loopShadow" x="-20%" y="-20%" width="140%" height="140%">
-                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#ea580c" flood-opacity="0.15" />
-              </filter>
-            </defs>
-            <path d="M50 50 C20 20, 20 80, 50 50 C80 20, 120 20, 150 50 C180 80, 180 20, 150 50 C120 80, 80 80, 50 50 Z" stroke="url(#infinityLoop)" strokeWidth="4.5" fill="none" strokeLinecap="round" filter="url(#loopShadow)" />
-            <circle cx="50" cy="50" r="6" fill="#1e293b" stroke="#ffffff" strokeWidth="1.2" />
-            <circle cx="150" cy="50" r="6" fill="#1e293b" stroke="#ffffff" strokeWidth="1.2" />
-            <circle cx="100" cy="50" r="5" fill="#ea580c" />
-            <path d="M100 20 L102 24 L106 24 L103 27 L104 31 L100 29 L96 31 L97 27 L94 24 L98 24 Z" fill="#FFB200" />
-            <path d="M55 75 L56.5 78 L59.5 78 L57 80.5 L58 83.5 L55 82 L52 83.5 L53 80.5 L50.5 78 L53.5 78 Z" fill="#10b981" />
-          </svg>
-        </div>
-        <h3 className="invest-stat-title">Robust Loyalty Loops</h3>
-        <p className="invest-stat-desc">High-frequency user engagement models supported by escrow payments, driving superior customer lifetime value (LTV).</p>
-      </div>
     </div>
   </section>
 

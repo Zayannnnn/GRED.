@@ -37,6 +37,28 @@ function ProviderApp() {
         Join GRED’s trusted provider network and connect your company with customers across Kerala. Access endless local demand, organize bookings seamlessly, and scale your service revenue.
       </p>
 
+      <h2 className="provider-download-heading">Download the Provider app now</h2>
+      <div className="hero-app-badges provider-app-badges" aria-label="Download the GRED Provider app">
+        <button type="button" className="app-badge app-store" disabled>
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.22.67-2.94 1.52-.63.73-1.18 1.87-1.03 2.97 1.12.09 2.27-.56 2.98-1.43Z"/>
+          </svg>
+          <div className="badge-text">
+            <span>Coming Soon</span>
+            <strong>App Store</strong>
+          </div>
+        </button>
+        <a href="https://play.google.com/store/apps/details?id=com.gredapp.provider" target="_blank" rel="noopener noreferrer" className="app-badge google-play" aria-label="Get it on Google Play">
+          <svg viewBox="0 0 512 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/>
+          </svg>
+          <div className="badge-text">
+            <span>GET IT ON</span>
+            <strong>Google Play</strong>
+          </div>
+        </a>
+      </div>
+
       {/* Trust Badges List */}
       <div className="provider-trust-grid">
         <div className="provider-trust-card">
@@ -59,7 +81,7 @@ function ProviderApp() {
           </div>
           <div className="provider-trust-text">
             <h3 className="provider-trust-heading">Direct & Secure Payouts</h3>
-            <p className="provider-trust-desc">Receive clear, hassle-free automated deposits directly into your bank account with complete transparency.</p>
+            <p className="provider-trust-desc">Receive direct payments from clients after completing services for them</p>
           </div>
         </div>
 
@@ -122,70 +144,6 @@ function ProviderApp() {
           <circle cx="140" cy="50" r="5" fill="#ea580c" />
         </g>
       </svg>
-    </section>
-
-    {/* RIGHT SIDE: Application Form Card */}
-    <section className="provider-right-form" aria-label="GRED partner registration form">
-      <div className="provider-form-card">
-        <h2 className="provider-form-title">Partner Application Form</h2>
-
-        <form className="provider-form" action="https://api.web3forms.com/submit" method="POST">
-
-          {/* Hidden inputs for Web3Forms */}
-          <input type="hidden" name="access_key" value="88ebc932-5173-4c09-a4b0-f37e152723a0" />
-          <input type="checkbox" name="botcheck" style={{display: "none"}} />
-          <input type="hidden" name="_subject" value="New Provider Application - GRED" />
-          <input type="hidden" name="redirect" value="/provider-thankyou" />
-
-          {/* Form Fields Grid Row */}
-          <div className="form-row">
-            <div className="form-group">
-              <label className="form-label" htmlFor="full-name">Full Name *</label>
-              <input className="form-input" type="text" id="full-name" name="Full Name" placeholder="Enter your full name" required />
-            </div>
-            <div className="form-group">
-              <label className="form-label" htmlFor="phone-number">Phone Number *</label>
-              <input className="form-input" type="tel" id="phone-number" name="Phone Number" placeholder="+91 98XXXXXXXX" required />
-            </div>
-          </div>
-
-          <div className="form-row">
-            <div className="form-group">
-              <label className="form-label" htmlFor="email">Email Address *</label>
-              <input className="form-input" type="email" id="email" name="Email Address" placeholder="yourcompany@gmail.com" required />
-            </div>
-            <div className="form-group">
-              <label className="form-label" htmlFor="company-name">Company Name *</label>
-              <input className="form-input" type="text" id="company-name" name="Company Name" placeholder="ABC Facility Services" required />
-            </div>
-          </div>
-
-          <div className="form-row">
-            <div className="form-group">
-              <label className="form-label" htmlFor="company-location">Company Location *</label>
-              <input className="form-input" type="text" id="company-location" name="Company Location" placeholder="Kakkanad, Kochi" required />
-            </div>
-            <div className="form-group">
-              <label className="form-label" htmlFor="services-provided">Services Provided *</label>
-              <input className="form-input" type="text" id="services-provided" name="Services Provided" placeholder="Cleaning, Plumbing, Electrical" required />
-            </div>
-          </div>
-
-          <div className="form-group full-width">
-            <label className="form-label" htmlFor="message">Message / Additional Details</label>
-            <textarea className="form-textarea" id="message" name="Message" placeholder="Tell us about your company and services"></textarea>
-          </div>
-
-          {/* Premium Submit Button */}
-          <button className="submit-btn" type="submit">
-            Submit Application
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </button>
-        </form>
-      </div>
     </section>
 
   </main>

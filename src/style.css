@@ -1032,26 +1032,6 @@ body.nav-open {
   filter: drop-shadow(0 22px 34px rgba(0, 0, 0, 0.07));
 }
 
-.city-grid path {
-  fill: none;
-  stroke: rgba(0, 0, 0, 0.08);
-  stroke-width: 2;
-  stroke-dasharray: 8 12;
-  animation: gridFlow 12s linear infinite;
-}
-
-@keyframes gridFlow {
-  to { stroke-dashoffset: -120; }
-}
-
-.idle-road {
-  fill: none;
-  stroke: rgba(0, 0, 0, 0.04);
-  stroke-width: 4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
 .route-shadow {
   fill: none;
   stroke: rgba(255, 178, 0, 0.05);
@@ -1079,35 +1059,6 @@ body.nav-open {
 
 @keyframes routeMotion {
   to { stroke-dashoffset: -50; }
-}
-
-.city-block {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: cityFloat 5s ease-in-out infinite;
-}
-
-.city-block polygon:first-child {
-  fill: #ffffff;
-  stroke: rgba(0, 0, 0, 0.08);
-}
-
-.city-block polygon:nth-child(2) {
-  fill: #f8fafc;
-  stroke: rgba(0, 0, 0, 0.06);
-}
-
-.city-block polygon:nth-child(3) {
-  fill: #fff0bf;
-  stroke: rgba(245, 166, 35, 0.2);
-}
-
-.block-b { animation-delay: -1.4s; }
-.block-c { animation-delay: -2.2s; }
-
-@keyframes cityFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
 }
 
 .dashboard-panel-svg rect {
@@ -1163,98 +1114,29 @@ body.nav-open {
   50% { opacity: 0.92; transform: translate(-50%, -50%) rotateX(62deg) rotateZ(-38deg) scale(1.03); }
 }
 
-.dispatch-rider {
-  position: absolute;
-  z-index: 25; /* Higher z-index to sit clearly above grid elements */
-  pointer-events: none;
-}
-
-.dispatch-rider svg {
-  width: 100%;
-  height: 100%;
-}
-
-/* Active provider: glowing, premium, realistic travel timing */
+/* The SVG motion paths share the road geometry and scale with the map. */
 .dispatch-rider.active-provider {
-  width: 48px;
-  height: 48px;
-  offset-path: path("M88 358 C116 376 166 346 190 286 C210 238 234 200 272 178 C312 156 362 132 402 118");
-  offset-rotate: auto;
-  animation: activeDispatchMotion 7.5s infinite;
-  filter: drop-shadow(0 10px 18px rgba(255, 178, 0, 0.45));
+  animation: activeDispatchFade 7.5s infinite;
+  filter: drop-shadow(0 5px 8px rgba(255, 178, 0, 0.45));
 }
 
-@keyframes activeDispatchMotion {
-  0% {
-    offset-distance: 0%;
-    opacity: 0;
-    transform: translate(-50%, -50%) scale(0.7);
-    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  }
-  12% {
-    offset-distance: 5%;
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(1);
-    animation-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1); /* premium ease-in-out glide */
-  }
-  82% {
-    offset-distance: 95%;
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(1);
-    animation-timing-function: cubic-bezier(0.4, 0, 1, 1);
-  }
-  90%, 100% {
-    offset-distance: 100%;
-    opacity: 0;
-    transform: translate(-50%, -50%) scale(0.7);
-  }
-}
-
-/* Idle background providers: small, faint, semi-transparent, subtle active feel */
 .dispatch-rider.idle-provider {
-  width: 32px;
-  height: 32px;
-  filter: grayscale(0.8) opacity(0.3) drop-shadow(0 4px 8px rgba(0,0,0,0.08));
+  animation: idleDispatchFade 14s linear infinite;
+  filter: grayscale(0.8);
 }
 
-.dispatch-rider.idle-provider-1 {
-  offset-path: path("M 268,284 C 306,252 338,222 372,204");
-  offset-rotate: auto;
-  animation: idleDispatchOne 14s linear infinite;
+.dispatch-rider.idle-provider-late {
+  animation-duration: 18s;
 }
 
-.dispatch-rider.idle-provider-2 {
-  offset-path: path("M 152,196 C 196,234 238,282 278,334");
-  offset-rotate: auto;
-  animation: idleDispatchTwo 18s linear infinite;
+@keyframes activeDispatchFade {
+  0%, 90%, 100% { opacity: 0; }
+  12%, 82% { opacity: 1; }
 }
 
-@keyframes idleDispatchOne {
-  0% {
-    offset-distance: 0%;
-    opacity: 0;
-  }
-  8%, 92% {
-    opacity: 0.35;
-  }
-  100% {
-    offset-distance: 100%;
-    opacity: 0;
-  }
-}
-
-@keyframes idleDispatchTwo {
-  0% {
-    offset-distance: 0%;
-    opacity: 0;
-  }
-  6%, 94% {
-    opacity: 0.35;
-  }
-  100% {
-    offset-distance: 100%;
-    opacity: 0;
-  }
+@keyframes idleDispatchFade {
+  0%, 100% { opacity: 0; }
+  8%, 92% { opacity: 0.3; }
 }
 
 .gps-pin-pulse {
@@ -1360,15 +1242,6 @@ body.nav-open {
   letter-spacing: 0.02em;
 }
 
-.status-badge::before {
-  content: "";
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #10b981;
-}
-
 .hero-card-status h6 {
   font-size: 0.88rem;
   font-weight: 900;
@@ -1464,16 +1337,6 @@ body.nav-open {
   font-weight: 900;
   color: #000000;
   animation: floatingCard 6s ease-in-out infinite -2s;
-}
-
-.hero-card-badge::before {
-  content: "";
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #10b981;
-  animation: pulse 1.5s infinite alternate;
 }
 
 .hero-card-mini {
@@ -1972,15 +1835,6 @@ body.nav-open {
   display: flex;
   align-items: center;
   gap: 10px;
-}
-
-.about-mini-card h3::before {
-  content: "";
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent-amber);
 }
 
 .about-mini-card p {
@@ -4638,12 +4492,6 @@ body.nav-open {
     width: 100%;
     height: 100%;
   }
-  .dispatch-rider {
-    width: 38px;
-    height: 38px;
-    offset-path: path("M 73,315 L 202,244 L 330,174 L 260,102 L 124,178 Z");
-    animation-duration: 8s;
-  }
   .hero-card {
     border-radius: 15px;
     padding: 11px 13px;
@@ -4949,6 +4797,10 @@ body.nav-open {
 
 /* Reduced motion preference for accessibility and battery conservation */
 @media (prefers-reduced-motion: reduce) {
+  .dispatch-rider {
+    display: none;
+  }
+
   *, ::before, ::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

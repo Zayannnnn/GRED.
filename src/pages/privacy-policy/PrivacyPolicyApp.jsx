@@ -182,7 +182,7 @@ function PrivacyPolicyApp() {
         <li>Update their information</li>
         <li>Request account deletion</li>
       </ul>
-      <p>To request data deletion, you can submit an online request directly using our <a className="contact-email" href="/delete-data">Data Deletion Form</a>, or contact us via email.</p>
+      <p>To request data deletion, you can submit an online request directly using our <a className="contact-email" href="/delete-data/">Data Deletion Form</a>, or contact us via email.</p>
     </div>
 
     {/* Section 7 */}

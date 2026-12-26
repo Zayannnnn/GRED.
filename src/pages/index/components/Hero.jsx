@@ -154,15 +154,15 @@ function Hero() {
           <h1 className="hero-heading">Professional On-Demand Home Services at Your Doorstep.</h1>
           <p className="hero-subtitle">GRED is a city-based service marketplace platform that connects customers with trusted local service providers.</p>
           <div className="hero-cta-group" aria-label="Primary actions">
-            <a className="btn-hero btn-secondary" id="btn-hero-partner" href="/provider">Become a Partner</a>
+            <a className="btn-hero btn-secondary" id="btn-hero-partner" href="/provider/">Become a Partner</a>
           </div>
           <div className="hero-app-badges" aria-label="Download the GRED app">
-            <a href="javascript:void(0)" className="app-badge app-store" aria-label="Download on the App Store">
+            <a href="javascript:void(0)" className="app-badge app-store" aria-label="App Store: Coming Soon">
               <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                 <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.22.67-2.94 1.52-.63.73-1.18 1.87-1.03 2.97 1.12.09 2.27-.56 2.98-1.43Z"/>
               </svg>
               <div className="badge-text">
-                <span>Download on the</span>
+                <span>Coming Soon</span>
                 <strong>App Store</strong>
               </div>
             </a>
@@ -184,52 +184,95 @@ function Hero() {
               <div className="hero-glow-blob glow-1" aria-hidden="true"></div>
               <div className="hero-glow-blob glow-2" aria-hidden="true"></div>
               <div className="hero-canvas" id="hero-canvas" ref={canvasRef}>
-                <svg className="city-svg-bg" viewBox="0 0 520 520" role="img" aria-label="Animated smart city dispatch map">
+                <svg className="city-svg-bg" viewBox="0 0 520 520" role="img" aria-label="Animated dispatch route through a neighborhood with houses and apartments">
                   <defs>
                     <linearGradient id="amberRoad" x1="0%" x2="100%" y1="0%" y2="100%">
                       <stop offset="0%" stopColor="#FFB200" />
                       <stop offset="52%" stopColor="#FFC933" />
                       <stop offset="100%" stopColor="#F5A623" />
                     </linearGradient>
-                    <linearGradient id="glassTower" x1="0%" x2="100%" y1="0%" y2="100%">
-                      <stop offset="0%" stopColor="#ffffff" />
-                      <stop offset="100%" stopColor="#f8fafc" />
-                    </linearGradient>
+                    <path id="hero-dispatch-road" d="M88 358 C116 376 166 346 190 286 C210 238 234 200 272 178 C312 156 362 132 402 118" />
+                    <path id="hero-neighborhood-road" d="M133 399 C189 383 219 357 269 327 S371 273 441 256" />
+                    <path id="hero-neighborhood-side-road" d="M192 282 C238 306 280 346 305 377" />
+                    <g id="hero-neighborhood-house" strokeLinejoin="round">
+                      <path d="M-18 0 0-9 20 0 2 10Z" fill="#523c28" opacity=".12" stroke="none" />
+                      <path d="M-17-16 0-8 0 6-17-2Z" fill="#fffaf0" />
+                      <path d="M0-8 17-16 17-2 0 6Z" fill="#e6cca0" />
+                      <path d="M-20-15-7-32 12-24 0-6Z" fill="#e0a253" />
+                      <path d="M-7-32 12-24 20-16 0-6 12-24Z" fill="#b9743b" />
+                      <path d="M-12-11-7-9-7-4-12-6Z" fill="#718b90" stroke="none" />
+                      <path d="M5-6 10-9 10 1 5 4Z" fill="#956a4c" stroke="none" />
+                    </g>
+                    <g id="hero-neighborhood-apartment" strokeLinejoin="round">
+                      <path d="M-20 0 0-10 24 0 3 12Z" fill="#523c28" opacity=".12" stroke="none" />
+                      <path d="M-18-45 0-36 0 8-18-1Z" fill="#fff8e9" />
+                      <path d="M0-36 20-45 20-1 0 8Z" fill="#dec5a1" />
+                      <path d="M-18-45 1-54 20-45 0-36Z" fill="#e6ad64" />
+                      <path d="m-13-35 8 4m-8 7 8 4m-8 7 8 4m-8 7 8 4M5-31l9-4m-9 15 9-4m-9 15 9-4M5 2l9-4" fill="none" stroke="#74898a" strokeWidth="2.7" strokeLinecap="round" />
+                    </g>
+                    <symbol id="hero-scooter" viewBox="0 0 96 72" fill="none">
+                      <ellipse cx="48" cy="62" rx="38" ry="5" fill="rgba(0,0,0,0.15)" />
+                      <circle cx="24" cy="52" r="10" fill="#111827" />
+                      <circle cx="24" cy="52" r="6" fill="#94a3b8" />
+                      <circle cx="24" cy="52" r="3" fill="#334155" />
+                      <circle cx="72" cy="52" r="10" fill="#111827" />
+                      <circle cx="72" cy="52" r="6" fill="#94a3b8" />
+                      <circle cx="72" cy="52" r="3" fill="#334155" />
+                      <path d="M34 50 L64 50 L66 44 L34 44 Z" fill="#1f2937" />
+                      <path d="M24 50 C24 38 34 34 48 34 L58 34 C64 34 66 42 64 50 Z" fill="#FFB200" />
+                      <path d="M60 48 L68 28 C70 24 73 24 74 24 L76 28 L68 50 Z" fill="#FFB200" />
+                      <rect x="36" y="30" width="22" height="6" rx="3" fill="#111827" />
+                      <rect x="10" y="16" width="20" height="20" rx="3" fill="#111827" />
+                      <rect x="13" y="19" width="14" height="14" rx="2" fill="#FFB200" />
+                      <path d="M22 23 C20 23 18 24 18 26 C18 28 20 29 22 29 C23.5 29 24 28 24 27.5 L24 26.5 L21.5 26.5"
+                        stroke="#111827" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                      <line x1="72" y1="52" x2="68" y2="22" stroke="#4b5563" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M64 22 L72 22" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M47 36 L52 46 L60 46" stroke="#111827" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                      <path d="M47 34 L53 22 L63 24" stroke="#111827" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                      <path d="M53 22 L66 22" stroke="#111827" strokeWidth="4" fill="none" strokeLinecap="round" />
+                      <circle cx="53" cy="14" r="7" fill="#FFB200" stroke="#111827" strokeWidth="1.5" />
+                      <path d="M54 12 L58 14 L55 17" fill="#111827" />
+                    </symbol>
                   </defs>
 
-                  <g className="city-grid">
-                    <path d="M74 348 C114 312 160 282 210 256 S292 234 340 196" />
-                    <path d="M104 304 C148 272 190 246 236 226" />
-                    <path d="M156 384 C214 336 260 316 322 298" />
-                    <path d="M148 190 C206 220 254 278 306 342" />
+                  <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+                    <use href="#hero-neighborhood-road" stroke="#e6ddcc" strokeWidth="20" />
+                    <use href="#hero-neighborhood-side-road" stroke="#e6ddcc" strokeWidth="20" />
+                    <use href="#hero-neighborhood-road" stroke="#a5a8a7" strokeWidth="15" />
+                    <use href="#hero-neighborhood-side-road" stroke="#a5a8a7" strokeWidth="15" />
+                    <use href="#hero-dispatch-road" stroke="#e6ddcc" strokeWidth="30" />
+                    <use href="#hero-dispatch-road" stroke="#787f80" strokeWidth="24" />
+                    <use href="#hero-neighborhood-road" stroke="#fff8e9" strokeWidth="1.5" strokeDasharray="4 6" />
+                    <use href="#hero-neighborhood-side-road" stroke="#fff8e9" strokeWidth="1.5" strokeDasharray="4 6" />
+                    <use href="#hero-dispatch-road" stroke="#fff8e9" strokeWidth="1.5" strokeDasharray="5 7" />
                   </g>
 
-                  <path className="idle-road" d="M88 358 C156 308 214 276 282 238 S346 198 374 180" />
+                  <g stroke="#876e52" strokeWidth=".75">
+                    <use href="#hero-neighborhood-house" x="220" y="199" />
+                    <use href="#hero-neighborhood-house" x="176" y="239" />
+                    <use href="#hero-neighborhood-house" x="136" y="264" />
+                    <use href="#hero-neighborhood-house" x="150" y="294" />
+                    <use href="#hero-neighborhood-house" x="102" y="320" />
+                    <use href="#hero-neighborhood-apartment" x="306" y="229" />
+                    <use href="#hero-neighborhood-apartment" x="352" y="211" />
+                    <use href="#hero-neighborhood-apartment" x="397" y="236" />
+                    <use href="#hero-neighborhood-house" x="258" y="272" />
+                    <use href="#hero-neighborhood-house" x="304" y="280" />
+                    <use href="#hero-neighborhood-house" x="343" y="261" />
+                    <use href="#hero-neighborhood-house" x="389" y="306" />
+                    <use href="#hero-neighborhood-house" x="432" y="284" />
+                    <use href="#hero-neighborhood-apartment" x="345" y="352" />
+                    <use href="#hero-neighborhood-house" x="235" y="384" />
+                    <use href="#hero-neighborhood-house" x="274" y="407" />
+                  </g>
 
-                  <path className="route-shadow"
-                    d="M88 358 C116 376 166 346 190 286 C210 238 234 200 272 178 C312 156 362 132 402 118" />
-                  <path className="route-line"
-                    d="M88 358 C116 376 166 346 190 286 C210 238 234 200 272 178 C312 156 362 132 402 118" />
+                  <use className="route-shadow" href="#hero-dispatch-road" />
+                  <use className="route-line" href="#hero-dispatch-road" />
                   <circle className="map-node" cx="348" cy="122" r="4" />
                   <circle className="map-node" cx="272" cy="178" r="4" />
                   <circle className="map-node" cx="190" cy="286" r="4" />
                   <circle className="map-node" cx="118" cy="368" r="4" />
-
-                  <g className="city-block block-a">
-                    <polygon points="174,205 224,180 274,205 224,232" />
-                    <polygon points="174,205 224,232 224,292 174,264" />
-                    <polygon points="274,205 224,232 224,292 274,264" />
-                  </g>
-                  <g className="city-block block-b">
-                    <polygon points="304,275 356,249 408,275 356,303" />
-                    <polygon points="304,275 356,303 356,364 304,335" />
-                    <polygon points="408,275 356,303 356,364 408,335" />
-                  </g>
-                  <g className="city-block block-c">
-                    <polygon points="106,305 150,284 194,306 150,330" />
-                    <polygon points="106,305 150,330 150,380 106,354" />
-                    <polygon points="194,306 150,330 150,380 194,354" />
-                  </g>
 
                   <g className="dashboard-panel-svg">
                     <rect x="58" y="88" width="126" height="72" rx="18" />
@@ -239,91 +282,29 @@ function Hero() {
                     <circle cx="130" cy="124" r="4" />
                     <circle cx="158" cy="104" r="4" />
                   </g>
+
+                  <g className="dispatch-rider active-provider" aria-hidden="true">
+                    <animateMotion dur="7.5s" repeatCount="indefinite" rotate="auto" keyPoints="0;0.05;0.95;1;1" keyTimes="0;0.12;0.82;0.90;1" calcMode="linear">
+                      <mpath href="#hero-dispatch-road" />
+                    </animateMotion>
+                    <use href="#hero-scooter" x="-24" y="-31" width="48" height="36" />
+                  </g>
+                  <g className="dispatch-rider idle-provider" aria-hidden="true">
+                    <animateMotion dur="14s" repeatCount="indefinite" rotate="auto">
+                      <mpath href="#hero-neighborhood-road" />
+                    </animateMotion>
+                    <use href="#hero-scooter" x="-16" y="-21" width="32" height="24" />
+                  </g>
+                  <g className="dispatch-rider idle-provider idle-provider-late" aria-hidden="true">
+                    <animateMotion dur="18s" repeatCount="indefinite" rotate="auto">
+                      <mpath href="#hero-neighborhood-side-road" />
+                    </animateMotion>
+                    <use href="#hero-scooter" x="-16" y="-21" width="32" height="24" />
+                  </g>
                 </svg>
 
                 <div className="hero-orbit-ring ring-one" aria-hidden="true"></div>
                 <div className="hero-orbit-ring ring-two" aria-hidden="true"></div>
-
-                <div className="dispatch-rider active-provider" aria-hidden="true">
-                  <svg viewBox="0 0 96 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <ellipse cx="48" cy="62" rx="38" ry="5" fill="rgba(0,0,0,0.15)" />
-                    <circle cx="24" cy="52" r="10" fill="#111827" />
-                    <circle cx="24" cy="52" r="6" fill="#94a3b8" />
-                    <circle cx="24" cy="52" r="3" fill="#334155" />
-                    <circle cx="72" cy="52" r="10" fill="#111827" />
-                    <circle cx="72" cy="52" r="6" fill="#94a3b8" />
-                    <circle cx="72" cy="52" r="3" fill="#334155" />
-                    <path d="M34 50 L64 50 L66 44 L34 44 Z" fill="#1f2937" />
-                    <path d="M24 50 C24 38 34 34 48 34 L58 34 C64 34 66 42 64 50 Z" fill="#FFB200" />
-                    <path d="M60 48 L68 28 C70 24 73 24 74 24 L76 28 L68 50 Z" fill="#FFB200" />
-                    <rect x="36" y="30" width="22" height="6" rx="3" fill="#111827" />
-                    <rect x="10" y="16" width="20" height="20" rx="3" fill="#111827" />
-                    <rect x="13" y="19" width="14" height="14" rx="2" fill="#FFB200" />
-                    <path d="M22 23 C20 23 18 24 18 26 C18 28 20 29 22 29 C23.5 29 24 28 24 27.5 L24 26.5 L21.5 26.5"
-                      stroke="#111827" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <line x1="72" y1="52" x2="68" y2="22" stroke="#4b5563" strokeWidth="3" strokeLinecap="round" />
-                    <path d="M64 22 L72 22" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
-                    <path d="M47 36 L52 46 L60 46" stroke="#111827" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M47 34 L53 22 L63 24" stroke="#111827" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M53 22 L66 22" stroke="#111827" strokeWidth="4" fill="none" strokeLinecap="round" />
-                    <circle cx="53" cy="14" r="7" fill="#FFB200" stroke="#111827" strokeWidth="1.5" />
-                    <path d="M54 12 L58 14 L55 17" fill="#111827" />
-                  </svg>
-                </div>
-
-                <div className="dispatch-rider idle-provider idle-provider-1" aria-hidden="true">
-                  <svg viewBox="0 0 96 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <ellipse cx="48" cy="62" rx="38" ry="5" fill="rgba(0,0,0,0.15)" />
-                    <circle cx="24" cy="52" r="10" fill="#111827" />
-                    <circle cx="24" cy="52" r="6" fill="#94a3b8" />
-                    <circle cx="24" cy="52" r="3" fill="#334155" />
-                    <circle cx="72" cy="52" r="10" fill="#111827" />
-                    <circle cx="72" cy="52" r="6" fill="#94a3b8" />
-                    <circle cx="72" cy="52" r="3" fill="#334155" />
-                    <path d="M34 50 L64 50 L66 44 L34 44 Z" fill="#1f2937" />
-                    <path d="M24 50 C24 38 34 34 48 34 L58 34 C64 34 66 42 64 50 Z" fill="#FFB200" />
-                    <path d="M60 48 L68 28 C70 24 73 24 74 24 L76 28 L68 50 Z" fill="#FFB200" />
-                    <rect x="36" y="30" width="22" height="6" rx="3" fill="#111827" />
-                    <rect x="10" y="16" width="20" height="20" rx="3" fill="#111827" />
-                    <rect x="13" y="19" width="14" height="14" rx="2" fill="#FFB200" />
-                    <path d="M22 23 C20 23 18 24 18 26 C18 28 20 29 22 29 C23.5 29 24 28 24 27.5 L24 26.5 L21.5 26.5"
-                      stroke="#111827" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <line x1="72" y1="52" x2="68" y2="22" stroke="#4b5563" strokeWidth="3" strokeLinecap="round" />
-                    <path d="M64 22 L72 22" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
-                    <path d="M47 36 L52 46 L60 46" stroke="#111827" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M47 34 L53 22 L63 24" stroke="#111827" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M53 22 L66 22" stroke="#111827" stroke-width="4" fill="none" strokeLinecap="round" />
-                    <circle cx="53" cy="14" r="7" fill="#FFB200" stroke="#111827" strokeWidth="1.5" />
-                    <path d="M54 12 L58 14 L55 17" fill="#111827" />
-                  </svg>
-                </div>
-
-                <div className="dispatch-rider idle-provider idle-provider-2" aria-hidden="true">
-                  <svg viewBox="0 0 96 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <ellipse cx="48" cy="62" rx="38" ry="5" fill="rgba(0,0,0,0.15)" />
-                    <circle cx="24" cy="52" r="10" fill="#111827" />
-                    <circle cx="24" cy="52" r="6" fill="#94a3b8" />
-                    <circle cx="24" cy="52" r="3" fill="#334155" />
-                    <circle cx="72" cy="52" r="10" fill="#111827" />
-                    <circle cx="72" cy="52" r="6" fill="#94a3b8" />
-                    <circle cx="72" cy="52" r="3" fill="#334155" />
-                    <path d="M34 50 L64 50 L66 44 L34 44 Z" fill="#1f2937" />
-                    <path d="M24 50 C24 38 34 34 48 34 L58 34 C64 34 66 42 64 50 Z" fill="#FFB200" />
-                    <path d="M60 48 L68 28 C70 24 73 24 74 24 L76 28 L68 50 Z" fill="#FFB200" />
-                    <rect x="36" y="30" width="22" height="6" rx="3" fill="#111827" />
-                    <rect x="10" y="16" width="20" height="20" rx="3" fill="#111827" />
-                    <rect x="13" y="19" width="14" height="14" rx="2" fill="#FFB200" />
-                    <path d="M22 23 C20 23 18 24 18 26 C18 28 20 29 22 29 C23.5 29 24 28 24 27.5 L24 26.5 L21.5 26.5"
-                      stroke="#111827" strokeWidth="1.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <line x1="72" y1="52" x2="68" y2="22" stroke="#4b5563" strokeWidth="3" strokeLinecap="round" />
-                    <path d="M64 22 L72 22" stroke="#111827" strokeWidth="3" strokeLinecap="round" />
-                    <path d="M47 36 L52 46 L60 46" stroke="#111827" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M47 34 L53 22 L63 24" stroke="#111827" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M53 22 L66 22" stroke="#111827" strokeWidth="4" fill="none" strokeLinecap="round" />
-                    <circle cx="53" cy="14" r="7" fill="#FFB200" stroke="#111827" strokeWidth="1.5" />
-                    <path d="M54 12 L58 14 L55 17" fill="#111827" />
-                  </svg>
-                </div>
 
                 <div className="gps-pin-pulse user-pin" aria-hidden="true"><span className="gps-pin-inner"></span></div>
                 <div className="gps-pin-pulse provider-pin" aria-hidden="true"><span className="gps-pin-inner"></span></div>
@@ -338,16 +319,15 @@ function Hero() {
                   </div>
                 </article>
 
-                <article className="hero-card hero-card-status">
-                  <span className="status-badge">Provider found</span>
-                  <h6>GRED provider is on the way</h6>
-                  <div className="loading-bar-wrap">
-                    <div className="loading-bar-fill"></div>
-                  </div>
-                </article>
-
                 <article className="hero-card hero-card-badge">verified partners nearby</article>
               </div>
+              <article className="hero-card hero-card-status">
+                <span className="status-badge">Provider found</span>
+                <h6>GRED provider is on the way</h6>
+                <div className="loading-bar-wrap">
+                  <div className="loading-bar-fill"></div>
+                </div>
+              </article>
             </div>
           </div>
         </section>

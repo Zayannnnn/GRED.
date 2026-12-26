@@ -6,8 +6,6 @@ function WhyChoose() {
 {/* 4. WHY CHOOSE GRED */}
     <section id="why-choose" className="section-padding scroll-reveal">
       <h2 className="section-title">Why Choose GRED</h2>
-      <p className="section-subtitle">We focus on elite standards and engineering solutions to secure total peace of mind.
-      </p>
 
       <div className="features-grid">
         {/* Feature 1: Verified Providers */}
@@ -131,8 +129,7 @@ function WhyChoose() {
             </svg>
           </div>
           <h3 className="feature-title">Real-time Updates</h3>
-          <p className="feature-desc">Monitor your dispatched provider's live GPS route directly within your GRED dashboard
-            for seamless handoffs.</p>
+          <p className="feature-desc">Get to know if your order is pending or accepted by the provider in real time</p>
         </div>
 
         {/* Feature 5: Safe Payments */}
@@ -163,8 +160,7 @@ function WhyChoose() {
             </svg>
           </div>
           <h3 className="feature-title">Safe Payments</h3>
-          <p className="feature-desc">Payments are securely processed and held in escrow, released only when you are 100%
-            happy with the task.</p>
+          <p className="feature-desc">Pay directly to the provider after the task is completed and is upto your satisfaction</p>
         </div>
 
         {/* Feature 6: Trusted Marketplace */}

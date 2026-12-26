@@ -14,12 +14,8 @@ const faqData = [
     a: "Customers can rate and review every completed booking. Service agencies with repeated poor ratings are warned, monitored, and may be removed from the platform to maintain premium standards."
   },
   {
-    q: "Can I track my service provider live?",
-    a: "Yes. GRED provides real-time provider tracking so customers can monitor arrival progress and estimated timing directly inside the platform."
-  },
-  {
     q: "Can I reschedule or cancel my booking easily?",
-    a: "Absolutely. Bookings can be cancelled or rescheduled with absolute flexibility up to 3 hours prior to the scheduled start window with zero penalties. You can configure this directly inside the bookings history screen of the app."
+    a: "Absolutely, you can send a cancellation request to your service provider and if the cancellation time is one day before the booking that order will be approved for cancellation by that provider. After the successful cancellation the customer can book another service slot according to the availability of the slots."
   }
 ];
 
