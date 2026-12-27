@@ -1419,6 +1419,22 @@ body.nav-open {
   line-height: 1.6;
 }
 
+.services-booking {
+  max-width: 660px;
+  margin: 0 auto 44px;
+  text-align: center;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.services-booking p {
+  margin: 0 0 14px;
+}
+
+.services-booking a {
+  margin-top: 8px;
+}
+
 /* 1. ABOUT SECTION */
 .about-grid {
   display: grid;

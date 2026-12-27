@@ -2,16 +2,6 @@ import React, { useEffect, useRef, useCallback } from 'react';
 
 const servicesData = [
   {
-    id: "card-service-house-help",
-    btnId: "btn-service-house-help",
-    status: "available",
-    statusText: "Available Now",
-    icon: "https://res.cloudinary.com/dhxmwk5of/image/upload/q_auto,f_auto,w_160,c_scale/v1779363872/file_000000004ca07208b97fa5da8c067d03_fzrobj.png",
-    title: "House Help",
-    desc: "Professional on-demand household support, custom housekeeping, and daily assistance.",
-    comingSoon: false
-  },
-  {
     id: "card-service-car-service",
     btnId: "btn-service-car-service",
     status: "coming-soon",
@@ -228,7 +218,7 @@ function Services() {
   }, [getMaxSteps, scrollToStep]);
 
   // Render card markup
-  const renderCard = (item, index) => (
+  const renderCard = (item) => (
     <div 
       key={item.id} 
       className="service-card glass-panel" 
@@ -259,11 +249,16 @@ function Services() {
 
   return (
     <section id="services" className="section-padding scroll-reveal" ref={containerRef}>
-      <h2 className="section-title">Our Premium Services</h2>
-      <p className="section-subtitle">
-        Select from our elite range of household services. Fully customizable, vetted, and completed by experts.
-      </p>
+      <h2 className="section-title">Book home services in Ernakulam</h2>
+      <div className="services-booking">
+        <p>Book deep cleaning, pest control, AC maintenance, and AC installation with the GRED app.</p>
+        <p><strong>Areas served</strong> · Kaloor, Kakkanad, Edappally, Marine Drive, Thopumpaddy, and Ernakulam.</p>
+        <a className="btn-hero btn-secondary" href="https://play.google.com/store/apps/details?id=com.gredapp.mobile">
+          Get the GRED app on Google Play
+        </a>
+      </div>
 
+      <h3 className="section-title">Coming soon</h3>
       <div className="services-carousel-container">
         <div className="services-bg-glow-blob blob-orange" aria-hidden="true"></div>
         <div className="services-bg-glow-blob blob-yellow" aria-hidden="true"></div>
@@ -274,7 +269,7 @@ function Services() {
 
         <div className="services-carousel-wrapper" ref={wrapperRef}>
           <div className="services-grid" ref={gridRef}>
-            {servicesData.map((item, idx) => renderCard(item, idx))}
+            {servicesData.map(renderCard)}
           </div>
         </div>
       </div>
