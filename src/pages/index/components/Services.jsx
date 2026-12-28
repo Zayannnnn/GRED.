@@ -249,10 +249,20 @@ function Services() {
 
   return (
     <section id="services" className="section-padding scroll-reveal" ref={containerRef}>
-      <h2 className="section-title">Book home services in Ernakulam</h2>
+      <h2 className="section-title">Book cleaning and home services in Kochi</h2>
       <div className="services-booking">
-        <p>Book deep cleaning, pest control, AC maintenance, and AC installation with the GRED app.</p>
-        <p><strong>Areas served</strong> · Kaloor, Kakkanad, Edappally, Marine Drive, Thopumpaddy, and Ernakulam.</p>
+        <p>Choose a service to learn more, then check availability and book with the GRED app.</p>
+        <nav aria-label="Available home services" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px', margin: '0 0 18px' }}>
+          {[
+            ['Deep cleaning', '/cleaning-services-kochi/'],
+            ['Pest control', '/pest-control-kochi/'],
+            ['AC maintenance', '/ac-maintenance-kochi/'],
+            ['AC installation', '/ac-installation-kochi/'],
+          ].map(([label, url]) => (
+            <a key={url} href={url} style={{ color: 'var(--text-primary)', border: '1px solid var(--accent-amber)', borderRadius: '999px', padding: '8px 14px', textDecoration: 'none', fontWeight: 600 }}>{label}</a>
+          ))}
+        </nav>
+        <p><strong>Areas served</strong> · Kaloor, Kakkanad, Edappally, Marine Drive, Thoppumpady, and Ernakulam.</p>
         <a className="btn-hero btn-secondary" href="https://play.google.com/store/apps/details?id=com.gredapp.mobile">
           Get the GRED app on Google Play
         </a>

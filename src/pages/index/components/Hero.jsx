@@ -151,13 +151,13 @@ function Hero() {
 
       <div className="hero-split-container">
         <section className="hero-left" aria-label="GRED marketplace introduction">
-          <h1 className="hero-heading">Professional On-Demand Home Services at Your Doorstep.</h1>
-          <p className="hero-subtitle">GRED is a city-based service marketplace platform that connects customers with trusted local service providers.</p>
+          <h1 className="hero-heading">Professional Home Services in Kochi, at Your Doorstep.</h1>
+          <p className="hero-subtitle">GRED connects homes in Kochi and Ernakulam with local providers for deep cleaning, pest control, AC maintenance and AC installation.</p>
           <div className="hero-cta-group" aria-label="Primary actions">
             <a className="btn-hero btn-secondary" id="btn-hero-partner" href="/provider/">Become a Partner</a>
           </div>
           <div className="hero-app-badges" aria-label="Download the GRED app">
-            <a href="javascript:void(0)" className="app-badge app-store" aria-label="App Store: Coming Soon">
+            <span className="app-badge app-store" aria-label="App Store: Coming Soon">
               <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                 <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.22.67-2.94 1.52-.63.73-1.18 1.87-1.03 2.97 1.12.09 2.27-.56 2.98-1.43Z"/>
               </svg>
@@ -165,7 +165,7 @@ function Hero() {
                 <span>Coming Soon</span>
                 <strong>App Store</strong>
               </div>
-            </a>
+            </span>
             <a href="https://play.google.com/store/apps/details?id=com.gredapp.mobile" target="_blank" rel="noopener noreferrer" className="app-badge google-play" aria-label="Get it on Google Play">
               <svg viewBox="0 0 512 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                 <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/>
